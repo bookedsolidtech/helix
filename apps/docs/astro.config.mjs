@@ -10,7 +10,18 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 // https://astro.build/config
 export default defineConfig({
   site: 'https://helix.bookedsolid.tech',
+  // Astro 7 defaults to 'jsx', which strips whitespace between inline elements
+  // ("Overview Next" renders as "OverviewNext"). Keep the Astro 5/6 behaviour.
+  compressHTML: true,
+  // Starlight used to force 'where'. The new default ('attribute') raises scoped
+  // style specificity, which changes what custom.css and our overrides win.
+  scopedStyleStrategy: 'where',
   vite: {
+    build: {
+      // Starlight 0.43's browser floor. Without a target, Lightning CSS (the
+      // Vite 8 minifier) drops -webkit-backdrop-filter, which Safari 17 needs.
+      cssTarget: ['chrome116', 'edge116', 'firefox125', 'safari17'],
+    },
     resolve: {
       alias: {
         '@helixui/library/components/': path.resolve(

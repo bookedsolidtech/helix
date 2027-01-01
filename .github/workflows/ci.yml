@@ -272,7 +272,7 @@ jobs:
     name: Test (${{ matrix.shard }})
     needs: [changes, secret-scan]
     if: needs.changes.outputs.source == 'true' && needs.changes.outputs.is_audit != 'true'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     strategy:
       fail-fast: false
@@ -481,7 +481,7 @@ jobs:
     name: Coverage
     needs: [changes, secret-scan]
     if: needs.changes.outputs.source == 'true' && needs.changes.outputs.is_audit != 'true'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     # vitest --coverage.enabled + browser-mode + chromium deadlocks at this
     # surface size regardless of how the work is partitioned. Tracked at
     # https://github.com/bookedsolidtech/helix/issues/1556. Until the infra
@@ -722,7 +722,7 @@ jobs:
     name: A11y Audit
     needs: [changes, secret-scan, build]
     if: needs.changes.outputs.is_audit != 'true'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v6
@@ -1040,7 +1040,7 @@ jobs:
       needs.changes.outputs.source == 'true' &&
       needs.changes.outputs.is_audit != 'true' &&
       !contains(github.head_ref || github.ref_name, 'audit-fix')
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v6
@@ -1206,7 +1206,7 @@ jobs:
     name: Storybook Tests
     needs: [changes, secret-scan, build]
     if: needs.changes.outputs.is_audit != 'true'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     # Per-file runner (apps/storybook/scripts/test-shards.mjs) spawns a
     # fresh Chromium per story file — each file finishes in ~4–5s, full
     # 84-file suite in ~6–7 minutes. Plus install + build + Playwright
@@ -1256,7 +1256,7 @@ jobs:
     name: Test React Wrappers
     needs: [changes, secret-scan]
     if: needs.changes.outputs.is_audit != 'true'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v6

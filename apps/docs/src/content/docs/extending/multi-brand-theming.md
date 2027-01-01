@@ -734,7 +734,7 @@ A single `@helixui/library` instance on a CDN serves all Drupal multisite instal
                     ┌─────────────────────────────────┐
                     │   CDN / Static Asset Server     │
                     │                                 │
-                    │  @helixui/library@3.11.2          │
+                    │  @helixui/library@3.11.3          │
                     │  ├── helix.esm.js               │
                     │  └── helix.css (base tokens)    │
                     └──────────────┬──────────────────┘
@@ -823,7 +823,7 @@ function harbor_health_preprocess_html(array &$variables): void {
     </script>
     <script
       type="module"
-      src="https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js"
+      src="https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js"
     ></script>
     {# Brand tokens loaded via Drupal library (harbor_health/brand-tokens) #}
   </head>

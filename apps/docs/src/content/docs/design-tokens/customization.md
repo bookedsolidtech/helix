@@ -120,10 +120,10 @@ When overriding tokens, provide corresponding dark mode values to maintain both 
 
 ## Best Practices
 
-1. **Override Semantic tokens** for global brand changes -- they cascade to all components automatically
+1. **Override Semantic tokens** for global brand changes — they cascade to all components automatically
 2. **Override Component tokens** for targeted component-specific tweaks
 3. **Never modify Primitive color ramps** unless you are replacing an entire palette
 4. **Test both themes** (light and dark) after any customization
-5. **Verify WCAG 2.2 contrast** -- AA (4.5:1 text, 3:1 UI/large text) as a floor and AAA (7:1 body text) on P0-surface pairings (per `aaa-verdicts.json`); run contrast checks on any custom color overrides
+5. **Verify WCAG 2.2 contrast** — AA (4.5:1 text, 3:1 UI/large text) as a floor and AAA (7:1 body text) on P0-surface pairings (per `aaa-verdicts.json`); run contrast checks on any custom color overrides
 6. **Use `var()` references** in overrides to stay connected to the token system rather than hardcoding raw values
 7. **Document overrides** so other teams understand which tokens have been customized and why
