@@ -16,7 +16,7 @@ curl -fsSL https://raw.githubusercontent.com/himerus/wc-2026/main/scripts/check-
 
 The script checks for:
 
-- ✅ Node.js 22.x (via nvm)
+- ✅ Node.js 22.x, 22.23.4 or later (via nvm)
 - ✅ npm 10.x
 - ✅ Git 2.x
 - ✅ Code editor (VS Code, Cursor, etc.)
@@ -55,9 +55,9 @@ cd wc-2026
 ### Step 2: Use Correct Node Version
 
 ```bash
-nvm use
-# Automatically reads .nvmrc and switches to Node 22.x
-# If Node 22.x not installed: nvm install 22
+nvm install
+# Reads .nvmrc, installs the latest Node 22.x and switches to it
+# 22.23.4 is the minimum, so an older installed 22.x is not enough
 ```
 
 ### Step 3: Install Dependencies

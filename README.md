@@ -125,7 +125,7 @@ See the [Drupal Integration Guide](https://helix.bookedsolid.tech/drupal/install
 
 ### Prerequisites
 
-- Node.js 22 LTS or Node.js 24 (Node 20 reaches upstream EOL on 2026-04-30)
+- Node.js 22 LTS (22.23.4 or later) or Node.js 24 (Node 20 reaches upstream EOL on 2026-04-30)
 - pnpm 9+ (via [Corepack](https://nodejs.org/api/corepack.html): `corepack enable`)
 - Git
 
