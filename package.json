@@ -90,7 +90,7 @@
     "changeset:version": "changeset version && pnpm install --no-frozen-lockfile && pnpm --filter=@helixui/library run figma:inventory",
     "changeset:publish": "changeset publish",
     "prepublishOnly": "node scripts/block-local-publish.mjs",
-    "prepare": "husky"
+    "prepare": "sh scripts/install-git-hooks.sh"
   },
   "lint-staged": {
     "*.{ts,tsx,js,jsx}": [
@@ -103,7 +103,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.10.1",
-    "@bookedsolid/rea": "^0.28.1",
+    "@bookedsolid/rea": "^0.54.10",
     "@changesets/cli": "^2.29.8",
     "@commitlint/cli": "^21.0.0",
     "@commitlint/config-conventional": "^21.0.0",
@@ -130,11 +130,13 @@
     "typescript-eslint": "^8.59.4"
   },
   "engines": {
-    "node": "^22.0.0 || ^24.0.0"
+    "node": "^22.23.4 || ^24.0.0"
   },
   "pnpm": {
     "overrides": {
-      "locutus": ">=3.0.14"
+      "locutus": ">=3.0.14",
+      "cross-spawn@7": "^7.1.0",
+      "proxy-addr@2": "^2.0.8"
     }
   },
   "packageManager": "pnpm@9.15.9"

@@ -59,21 +59,21 @@ Load `dist/cdn/core.js` (registry + tokens, ~8.4KB min+gz) once, then load each 
 # mytheme.libraries.yml
 
 helix-components:
-  version: 3.11.2
+  version: 3.11.3
   js:
     # Core: registry + tokens, ~8.4KB min+gz
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/cdn/core.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/cdn/core.js:
       type: external
       attributes:
         type: module
       preprocess: false
     # Per-component modules — ~2KB each; only list what the theme uses
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/cdn/hx-button.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/cdn/hx-button.js:
       type: external
       attributes:
         type: module
       preprocess: false
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/cdn/hx-card.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/cdn/hx-card.js:
       type: external
       attributes:
         type: module
@@ -92,9 +92,9 @@ helix-components:
 
 ```yaml
 helix-components:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js:
       type: external
       attributes:
         type: module
@@ -110,9 +110,9 @@ Both jsDelivr and unpkg are reliable and serve correct ES module MIME types. jsD
 ```yaml
 # Swap the host — same paths work on unpkg
 helix-components:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://unpkg.com/@helixui/library@3.11.2/dist/cdn/core.js:
+    https://unpkg.com/@helixui/library@3.11.3/dist/cdn/core.js:
       type: external
       attributes:
         type: module
@@ -125,16 +125,16 @@ To load the HELiX CSS bundle alongside the JavaScript:
 
 ```yaml
 helix-components:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js:
       type: external
       attributes:
         type: module
       preprocess: false
   css:
     theme:
-      https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/css/helix-all.css:
+      https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/css/helix-all.css:
         type: external
         preprocess: false
 ```
@@ -252,9 +252,9 @@ For link cards, use `href` (not `href`):
 
 ```yaml
 helix-components:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js:
       type: external
       attributes:
         type: module
@@ -285,9 +285,9 @@ helix-components:
 
 # After upgrade — change both, or Drupal keeps serving the cached asset
 helix-components:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js:
       type: external
       attributes:
         type: module
@@ -319,27 +319,27 @@ Loading the full bundle delivers all HELiX components. If your site uses only a 
 # mytheme.libraries.yml
 
 helix-button:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-button/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-button/index.js:
       type: external
       attributes:
         type: module
       preprocess: false
 
 helix-card:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-card/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-card/index.js:
       type: external
       attributes:
         type: module
       preprocess: false
 
 helix-text-input:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-text-input/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-text-input/index.js:
       type: external
       attributes:
         type: module
@@ -386,7 +386,7 @@ Subresource Integrity (SRI) lets browsers verify that CDN-delivered files haven'
 ### Generating the SRI Hash
 
 ```bash
-curl -s https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js | \
+curl -s https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js | \
   openssl dgst -sha384 -binary | \
   openssl base64 -A
 ```
@@ -397,9 +397,9 @@ This outputs a base64-encoded SHA-384 hash. Prepend `sha384-` to form the integr
 
 ```yaml
 helix-components:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js:
       type: external
       attributes:
         type: module
@@ -462,9 +462,9 @@ web/themes/custom/mytheme/
 
 ```yaml
 helix-components:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js:
       type: external
       attributes:
         type: module
@@ -497,7 +497,7 @@ Download the local copy to include in your theme:
 ```bash
 cd web/themes/custom/mytheme/libraries/helix
 # npm pack prints the tarball it wrote — capture it rather than guessing the name
-TARBALL=$(npm pack @helixui/library@3.11.2)
+TARBALL=$(npm pack @helixui/library@3.11.3)
 tar -xf "$TARBALL" --strip-components=1 package/dist
 rm "$TARBALL"
 ```
@@ -531,10 +531,10 @@ By default Drupal places scripts at the bottom of `<body>`. To load HELiX earlie
 
 ```yaml
 helix-components:
-  version: 3.11.2
+  version: 3.11.3
   header: true
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js:
       type: external
       attributes:
         type: module
@@ -576,7 +576,7 @@ customElements.get('hx-button');
 ```yaml
 helix-components:
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js:
       type: external
       attributes:
         type: module # This line must be present and indented under attributes
@@ -598,7 +598,7 @@ helix-components:
 ```yaml
 css:
   theme:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/css/helix-all.css:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/css/helix-all.css:
       type: external
       preprocess: false
 ```
@@ -649,10 +649,10 @@ libraries:
 
 ```yaml
 helix-components:
-  version: 3.11.2
+  version: 3.11.3
   header: true
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js:
       type: external
       attributes:
         type: module
@@ -660,7 +660,7 @@ helix-components:
       preprocess: false
   css:
     theme:
-      https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/css/helix-all.css:
+      https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/css/helix-all.css:
         type: external
         preprocess: false
 ```

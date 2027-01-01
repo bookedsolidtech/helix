@@ -21,6 +21,14 @@ if [ ! -f "package.json" ]; then
   exit 1
 fi
 
+# Node 24, or Node 22 from 22.23.4 (the docs site's minimum).
+node_ok() {
+  local version major minor patch
+  version=$(node -v 2>/dev/null) || return 1
+  IFS=. read -r major minor patch <<< "${version#v}"
+  [ "$major" -eq 24 ] || { [ "$major" -eq 22 ] && [ $((minor * 1000 + patch)) -ge 23004 ]; }
+}
+
 # Step 1: Check Node version
 echo -e "${BLUE}📋 Step 1: Checking Node.js version...${NC}"
 if [ -f ".nvmrc" ]; then
@@ -29,11 +37,11 @@ if [ -f ".nvmrc" ]; then
 
   if command -v nvm &> /dev/null; then
     echo "Using nvm to switch to Node ${REQUIRED_NODE}..."
-    nvm use || nvm install ${REQUIRED_NODE}
+    nvm use || true
+    node_ok || nvm install ${REQUIRED_NODE}
   else
-    CURRENT_NODE=$(node -v | sed 's/v//' | cut -d. -f1)
-    if [ "$CURRENT_NODE" -lt "$REQUIRED_NODE" ]; then
-      echo -e "${YELLOW}⚠️  Warning: Node.js ${REQUIRED_NODE}.x recommended, but you have v${CURRENT_NODE}${NC}"
+    if ! node_ok; then
+      echo -e "${YELLOW}⚠️  Warning: Node.js 22.23.4+ or 24.x required, but you have $(node -v)${NC}"
       echo "Install nvm: https://github.com/nvm-sh/nvm#installing-and-updating"
     fi
   fi

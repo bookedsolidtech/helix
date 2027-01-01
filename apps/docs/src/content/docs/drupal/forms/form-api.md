@@ -292,19 +292,19 @@ public function buildForm(array $form, FormStateInterface $form_state): array {
 ```yaml
 # my_module.libraries.yml
 helix-forms:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-text-input/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-text-input/index.js:
       type: external
       preprocess: false
       attributes:
         type: module
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-select/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-select/index.js:
       type: external
       preprocess: false
       attributes:
         type: module
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-checkbox/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-checkbox/index.js:
       type: external
       preprocess: false
       attributes:
@@ -318,9 +318,9 @@ Or load the full bundle:
 
 ```yaml
 helix-forms:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js:
       type: external
       preprocess: false
       attributes:
