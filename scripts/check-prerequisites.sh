@@ -19,16 +19,18 @@ ALL_GOOD=true
 echo -n "Checking Node.js... "
 if command -v node &> /dev/null; then
   NODE_VERSION=$(node -v)
-  NODE_MAJOR=$(echo $NODE_VERSION | sed 's/v//' | cut -d. -f1)
-  if [ "$NODE_MAJOR" -eq 22 ] || [ "$NODE_MAJOR" -eq 24 ]; then
+  IFS=. read -r NODE_MAJOR NODE_MINOR NODE_PATCH <<< "${NODE_VERSION#v}"
+  # The docs site (Astro 7) needs 22.23.4 or later on the Node 22 line.
+  if [ "$NODE_MAJOR" -eq 24 ] ||
+    { [ "$NODE_MAJOR" -eq 22 ] && [ $((NODE_MINOR * 1000 + NODE_PATCH)) -ge 23004 ]; }; then
     echo -e "${GREEN}✓ ${NODE_VERSION}${NC}"
   else
-    echo -e "${YELLOW}⚠️  ${NODE_VERSION} (22.x or 24.x required; odd majors are not LTS)${NC}"
+    echo -e "${YELLOW}⚠️  ${NODE_VERSION} (22.23.4+ or 24.x required; odd majors are not LTS)${NC}"
     ALL_GOOD=false
   fi
 else
   echo -e "${RED}✗ Not installed${NC}"
-  echo "  Install: https://nodejs.org/ (version 22.x or 24.x)"
+  echo "  Install: https://nodejs.org/ (version 22.23.4+ or 24.x)"
   ALL_GOOD=false
 fi
 

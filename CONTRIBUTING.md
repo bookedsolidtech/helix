@@ -73,7 +73,7 @@ Organization members typically commit without the trailer and that is fine for n
 
 ### Prerequisites
 
-- **Node.js**: 22 LTS or Node.js 24 (Node 20 reaches upstream EOL on 2026-04-30)
+- **Node.js**: 22 LTS (22.23.4 or later) or Node.js 24 (Node 20 reaches upstream EOL on 2026-04-30)
 - **pnpm**: 9.15.9 (install via `corepack enable && corepack prepare pnpm@9.15.9 --activate`)
 - **Git**: Latest stable version
 - **IDE**: VSCode recommended (with recommended extensions)
