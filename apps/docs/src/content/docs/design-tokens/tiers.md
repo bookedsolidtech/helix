@@ -136,5 +136,5 @@ Failing to follow this rule produces components that render correctly in Light m
 
 ## Next Steps
 
-- [Theming](/design-tokens/theming/) -- How themes swap Semantic references
-- [Customization](/design-tokens/customization/) -- Override tokens for your brand
+- [Theming](/design-tokens/theming/) — How themes swap Semantic references
+- [Customization](/design-tokens/customization/) — Override tokens for your brand

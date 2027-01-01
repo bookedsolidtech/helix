@@ -279,7 +279,7 @@ Flash of Unstyled Content occurs when components render as plain HTML before the
 helix-fouc:
   css:
     theme:
-      https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/fouc.css:
+      https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/fouc.css:
         type: external
 ```
 

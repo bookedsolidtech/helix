@@ -22,9 +22,9 @@ For detailed diagnostic walkthroughs, see [Troubleshooting](/drupal/troubleshoot
 ```yaml
 # mytheme.libraries.yml — use the correct versioned URL
 helix-button:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-button/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-button/index.js:
       type: external
       preprocess: false
       attributes:
@@ -35,7 +35,7 @@ helix-button:
 Full bundle alternative:
 
 ```text
-https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js
+https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js
 ```
 
 Then `drush cr`.
