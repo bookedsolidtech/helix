@@ -40,13 +40,13 @@ Add HELiX as a library dependency without removing anything. Both Bootstrap (or 
 ```yaml
 # mytheme.libraries.yml
 helix-core:
-  version: 3.11.2
+  version: 3.11.3
   css:
     theme:
       https://cdn.jsdelivr.net/npm/@helixui/tokens@3.9.4/dist/tokens.css:
         type: external
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-button/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-button/index.js:
       type: external
       preprocess: false
       attributes: { type: module, crossorigin: anonymous }
@@ -274,13 +274,13 @@ The CDN approach is the lowest-friction way to introduce HELiX into an existing 
 ```yaml
 # Add to an existing theme's libraries YAML
 helix-gradual:
-  version: 3.11.2
+  version: 3.11.3
   css:
     theme:
       https://cdn.jsdelivr.net/npm/@helixui/tokens@3.9.4/dist/tokens.css:
         type: external
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js:
       type: external
       preprocess: false
       attributes: { type: module, crossorigin: anonymous }

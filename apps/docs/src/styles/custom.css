@@ -920,8 +920,8 @@ starlight-theme-select button:hover {
   border-radius: var(--radius-full);
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(20px) saturate(150%);
   -webkit-backdrop-filter: blur(20px) saturate(150%);
+  backdrop-filter: blur(20px) saturate(150%);
   color: rgba(255, 255, 255, 0.85);
   font-size: 0.875rem;
   font-weight: 500;
@@ -1054,8 +1054,8 @@ starlight-theme-select button:hover {
   max-width: 680px;
   margin: 0 auto;
   background: rgba(0, 0, 0, 0.4);
-  backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
   border: 1px solid rgba(255, 255, 255, 0.08);
   box-shadow:
     0 25px 60px rgba(0, 0, 0, 0.4),
@@ -1192,8 +1192,8 @@ starlight-theme-select button:hover {
   border-radius: var(--radius-xl);
   background: var(--glass-bg);
   border: 1px solid var(--glass-border);
-  backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
   transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
   cursor: pointer;
   position: relative;
@@ -1261,8 +1261,8 @@ starlight-theme-select button:hover {
   justify-content: center;
   padding: 1rem;
   background: rgba(0, 0, 0, 0.7);
-  backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
 }
 
 .stat-modal.active {
@@ -1471,8 +1471,8 @@ starlight-theme-select button:hover {
   background: rgba(255, 255, 255, 0.05);
   color: white;
   border: 1.5px solid rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
 }
 
 .btn-secondary:hover {
@@ -2042,8 +2042,8 @@ starlight-theme-select button:hover {
   border-radius: var(--radius-xl);
   background: var(--glass-bg);
   border: 1px solid var(--glass-border);
-  backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
   transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
   cursor: default;
   position: relative;
@@ -3687,8 +3687,8 @@ wc-text-input:not(:defined) {
   border-radius: var(--radius-md);
   overflow: hidden;
   background: var(--glass-bg);
-  backdrop-filter: var(--glass-blur);
   -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
 }
 
 .component-demo__header {

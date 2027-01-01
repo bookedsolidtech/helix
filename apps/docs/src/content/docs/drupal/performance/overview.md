@@ -9,7 +9,7 @@ HELiX components are ES modules built on Lit. Loading them efficiently in Drupal
 
 ---
 
-## Bundle Size Reference — @helixui/library@3.11.2
+## Bundle Size Reference — @helixui/library@3.11.3
 
 These sizes are gzipped. Raw sizes are approximately 2.5–3× larger.
 
@@ -23,15 +23,15 @@ These sizes are gzipped. Raw sizes are approximately 2.5–3× larger.
 The full bundle CDN URL is:
 
 ```
-https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js
+https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js
 ```
 
 Per-component CDN pattern:
 
 ```text
-https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-button/index.js
-https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-card/index.js
-https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-text-input/index.js
+https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-button/index.js
+https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-card/index.js
+https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-text-input/index.js
 ```
 
 ---
@@ -45,9 +45,9 @@ Load all components at once from a single URL. Drupal attaches one library globa
 ```yaml
 # mytheme.libraries.yml
 helix:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js:
       type: external
       preprocess: false
       attributes:
@@ -70,9 +70,9 @@ Define a library per component and attach only what each template needs.
 ```yaml
 # mytheme.libraries.yml
 helix-button:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-button/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-button/index.js:
       type: external
       preprocess: false
       attributes:
@@ -80,9 +80,9 @@ helix-button:
         crossorigin: anonymous
 
 helix-card:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-card/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-card/index.js:
       type: external
       preprocess: false
       attributes:
@@ -90,9 +90,9 @@ helix-card:
         crossorigin: anonymous
 
 helix-text-input:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-text-input/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-text-input/index.js:
       type: external
       preprocess: false
       attributes:
@@ -121,7 +121,7 @@ Every HELiX component depends on Lit. When per-component files are loaded separa
 jsDelivr serves Lit as a shared module import. Because browsers cache ES modules by URL, the same Lit bundle is reused across all component imports when they reference the same URL:
 
 ```
-https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/lit-runtime.js
+https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/lit-runtime.js
 ```
 
 Define it as a dependency:
@@ -129,9 +129,9 @@ Define it as a dependency:
 ```yaml
 # mytheme.libraries.yml
 helix-runtime:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/lit-runtime.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/lit-runtime.js:
       type: external
       preprocess: false
       attributes:
@@ -139,9 +139,9 @@ helix-runtime:
         crossorigin: anonymous
 
 helix-button:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-button/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-button/index.js:
       type: external
       preprocess: false
       attributes:
@@ -151,9 +151,9 @@ helix-button:
     - mytheme/helix-runtime
 
 helix-card:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-card/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-card/index.js:
       type: external
       preprocess: false
       attributes:
@@ -236,7 +236,7 @@ function mytheme_page_attachments(array &$attachments): void {
   // Preload components used on every page.
   $attachments['#attached']['html_head_link'][][] = [
     'rel' => 'modulepreload',
-    'href' => 'https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/lit-runtime.js',
+    'href' => 'https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/lit-runtime.js',
     'crossorigin' => 'anonymous',
   ];
 }
@@ -280,9 +280,9 @@ helix-button:
 
 # New version — new URL, fresh download
 helix-button:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-button/index.js: ...
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-button/index.js: ...
 ```
 
 ### Drupal library version key

@@ -116,9 +116,9 @@ Open your theme's `mytheme.libraries.yml` and add:
 
 ```yaml
 helix-components:
-  version: 3.11.2
+  version: 3.11.3
   js:
-    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js:
+    https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js:
       type: external
       attributes:
         type: module
@@ -181,7 +181,7 @@ If the Shadow DOM is present, installation succeeded.
 
 | Package            | Version  | Purpose                                       |
 | ------------------ | -------- | --------------------------------------------- |
-| `@helixui/library` | `3.11.2` | Web components (buttons, cards, inputs, etc.) |
+| `@helixui/library` | `3.11.3` | Web components (buttons, cards, inputs, etc.) |
 | `@helixui/tokens`  | `3.9.4`  | Design tokens (colors, spacing, typography)   |
 
 All installation guides on this site use these versions. The two packages version independently —
@@ -193,9 +193,9 @@ check the latest release of each on npm before pinning a production URL.
 
 | Use case                                            | URL                                                                                       |
 | --------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| Full bundle                                         | `https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/index.js`                      |
-| CSS bundle                                          | `https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/css/helix-all.css`             |
-| Single component (example, **import map required**) | `https://cdn.jsdelivr.net/npm/@helixui/library@3.11.2/dist/components/hx-button/index.js` |
+| Full bundle                                         | `https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/index.js`                      |
+| CSS bundle                                          | `https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/css/helix-all.css`             |
+| Single component (example, **import map required**) | `https://cdn.jsdelivr.net/npm/@helixui/library@3.11.3/dist/components/hx-button/index.js` |
 
 > The single-component URL still imports a shared chunk and bare `lit` specifiers; supply an
 > import map (or use a bundler) before loading per-component modules in the browser. The full

@@ -48,9 +48,9 @@ HELIX uses a **three-tier design token system** with CSS custom properties. Toke
 
 HELIX ships with three built-in themes:
 
-1. **Light** -- Default theme for standard usage
-2. **Dark** -- Dark mode with adjusted contrast, surfaces, and shadows
-3. **High Contrast** -- Accessibility mode for users who require enhanced contrast ratios
+1. **Light** — Default theme for standard usage
+2. **Dark** — Dark mode with adjusted contrast, surfaces, and shadows
+3. **High Contrast** — Accessibility mode for users who require enhanced contrast ratios
 
 Themes are applied via attributes on the document root or automatically via media queries:
 - Dark: `data-theme="dark"` or `@media (prefers-color-scheme: dark)`
@@ -69,6 +69,6 @@ Tokens are defined in `tokens.json` and processed by `generate-css.ts` to output
 
 ## Next Steps
 
-- [Token Tiers](/design-tokens/tiers/) -- Understanding each tier
-- [Theming](/design-tokens/theming/) -- How to apply themes
-- [Customization](/design-tokens/customization/) -- Overriding tokens for your brand
+- [Token Tiers](/design-tokens/tiers/) — Understanding each tier
+- [Theming](/design-tokens/theming/) — How to apply themes
+- [Customization](/design-tokens/customization/) — Overriding tokens for your brand
