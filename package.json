@@ -90,7 +90,7 @@
     "changeset:version": "changeset version && pnpm install --no-frozen-lockfile && pnpm --filter=@helixui/library run figma:inventory",
     "changeset:publish": "changeset publish",
     "prepublishOnly": "node scripts/block-local-publish.mjs",
-    "prepare": "husky"
+    "prepare": "sh scripts/install-git-hooks.sh"
   },
   "lint-staged": {
     "*.{ts,tsx,js,jsx}": [
