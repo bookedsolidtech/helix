@@ -15,3 +15,10 @@ else
 fi
 [ -x "$hooks/pre-push" ] || hooks="$before"
 if [ -x "$hooks/pre-push" ]; then git config core.hooksPath "$hooks"; fi
+
+# With a --separate-git-dir repository git does not record where the main checkout is ("git worktree
+# list" shows the git directory), so a linked worktree cannot find it until this ran there once.
+case "$(git config core.hooksPath)" in
+  /*) ;;
+  *) echo "install-git-hooks: other worktrees may have no git hooks. Install dependencies in the main checkout once." >&2 ;;
+esac
